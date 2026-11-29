@@ -1,4 +1,4 @@
-# Class 12 Chemistry Practice
+# Class 12 Physics Practice
 
 Pick a section (One / Two / Three / Four / Five Marks), or pick a chapter and then a section, and practise 10 random questions at a time.
 
